@@ -6,7 +6,13 @@ Cross-organization enhancement tracking for Shikanime Labs and Shikanime Studio.
 ## Canonical Documentation
 
 - [SEP process](https://github.com/shikanime-labs/enhancements/blob/main/README.md) — what qualifies as an enhancement, the issue-plus-SEP workflow, and the stage progression provisional → implementable → implemented.
-- [SEP directory](https://github.com/shikanime-labs/enhancements/tree/main/seps) — all Shikanime Enhancement Proposals, one directory per SEP.
+- [SEP directory](https://github.com/shikanime-labs/enhancements/tree/main/seps) — all Shikanime Enhancement Proposals, filed under `seps/<owning-org>/NNNN-short-title/`, each with a `sep.yaml` (number, owning org, status) and a `README.md` body.
+- [SEP template](https://github.com/shikanime-labs/enhancements/tree/main/seps/NNNN-sep-template) — copy this directory when the tracking issue is filed.
+- [Enhancement issue template](https://github.com/shikanime-labs/enhancements/blob/main/.github/ISSUE_TEMPLATE/enhancement.md) — the tracking-issue form; its issue number becomes the SEP number.
+
+## Proposals
+
+- [SEP-7 — Label taxonomy and reset automation](https://github.com/shikanime-labs/enhancements/blob/main/seps/shikanime-labs/7-label-taxonomy/README.md) — one label convention for both orgs plus a workflow that keeps repositories converged to it; `provisional`, owned by shikanime-labs, tracked in issue #7.
 
 ## Navigation
 
