@@ -15,6 +15,14 @@ Cross-organization enhancement tracking for Shikanime Labs and Shikanime Studio.
 - [SEP-7 — Label taxonomy and reset automation](https://github.com/shikanime-labs/enhancements/blob/main/seps/shikanime-labs/7-label-taxonomy/README.md) — one label convention for both orgs plus a workflow that keeps repositories converged to it; `provisional`, owned by shikanime-labs, tracked in issue #7.
 - [SEP-15 — In-repo docs as the agent workflow knowledge base](https://github.com/shikanime-labs/enhancements/blob/main/seps/shikanime-labs/15-docs-as-agent-knowledge-base/README.md) — makes in-repo `docs/` the canonical home for agent-facing workflow knowledge, with the GitHub wiki kept as a rendered human index that links to it; `provisional`, owned by shikanime-labs, tracked in issue #15.
 
+## Contribution
+
+Blank issues are disabled. Open enhancement tracking issues through the
+[enhancement issue template](https://github.com/shikanime-labs/enhancements/blob/main/.github/ISSUE_TEMPLATE/enhancement.md);
+usage questions go to
+[shikanime-labs/manifests Discussions](https://github.com/shikanime-labs/manifests/discussions)
+before an issue is opened.
+
 ## Navigation
 
 - [Tracking issues](https://github.com/shikanime-labs/enhancements/issues) — one umbrella issue per enhancement. Its number is the SEP number.
