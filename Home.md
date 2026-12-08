@@ -13,7 +13,7 @@ Cross-organization enhancement tracking for Shikanime Labs and Shikanime Studio.
 ## Proposals
 
 - [SEP-7 — Label taxonomy and reset automation](https://github.com/shikanime-labs/enhancements/blob/main/seps/shikanime-labs/7-label-taxonomy/README.md) — one label convention for both orgs plus a workflow that keeps repositories converged to it; `provisional`, owned by shikanime-labs, tracked in issue #7.
-- [SEP-15 — In-repo docs as the agent workflow knowledge base](https://github.com/shikanime-labs/enhancements/blob/main/seps/shikanime-labs/15-docs-as-agent-knowledge-base/README.md) — makes in-repo `docs/` the canonical home for agent-facing workflow knowledge, with the GitHub wiki kept as a rendered human index that links to it; `provisional`, owned by shikanime-labs, tracked in issue #15.
+- [SEP-15 — In-repo docs as the agent workflow knowledge base](https://github.com/shikanime-labs/enhancements/blob/main/seps/shikanime-labs/15-docs-as-agent-knowledge-base/README.md) — makes in-repo `docs/` the canonical home for agent-facing workflow knowledge, with the GitHub wiki kept as a rendered human index that links to it; `implemented`, owned by shikanime-labs, tracked in issue #15.
 
 ## Contribution
 
